@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Currency Converter</h1>
+        <input type="number" id="amount" placeholder="Amount">
+        <select id="fromCurrency">
+            <option value="USD">USD - Dollar</option>
+            <option value="EUR">EUR - European</option>
+            <option value="GBP">GBP - Pound</option>
+            <option value="INR">INR - Indian Rupee</option>
+            <option value="JPY">JPY - Yen</option>
+            <option value="BHD">BHD - Dinar</option>
+            <option value="KRW">KRW - Won</option>
+            <option value="RUB">RUB - Russia</option>
+            <option value="BRL">BRL - Brazil</option>
+            <option value="MXN">MXN - Mexico</option>
+            <option value="HKD">HKD - Hong Kong</option>
+            <option value="SGD">SGD - Singapore</option>
+            <option value="NOK">NOK - Krone</option>
+            <option value="SEK">SEK - Krona</option>
+            <option value="SAR">SAR - Riyal</option>
+            <option value="KWD">KWD - Dinar</option>
+        </select>
+        <span>to</span>
+        <select id="toCurrency">
+            <option value="USD">USD - Dollar</option>
+            <option value="EUR">EUR - European</option>
+            <option value="GBP">GBP - Pound</option>
+            <option value="INR">INR - Indian Rupee</option>
+            <option value="JPY">JPY - Yen</option>
+            <option value="BHD">BHD - Dinar</option>
+            <option value="KRW">KRW - Won</option>
+            <option value="RUB">RUB - Russia</option>
+            <option value="BRL">BRL - Brazil</option>
+            <option value="MXN">MXN - Mexico</option>
+            <option value="HKD">HKD - Hong Kong</option>
+            <option value="SGD">SGD - Singapore</option>
+            <option value="NOK">NOK - Krone</option>
+            <option value="SEK">SEK - Krona</option>
+            <option value="SAR">SAR - Riyal</option>
+            <option value="KWD">KWD - Dinar</option>
+        </select>
+        <button onclick="convertCurrency()">Convert</button>
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
