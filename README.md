@@ -7,11 +7,6 @@ A simple and responsive web app that converts currencies in real time using the 
 
 ---
 
-## 🌐 Live Demo
-
-🔗 **Try it here:** [https://your-currency-converter-link.com](https://your-currency-converter-link.com)
-
----
 
 ## 🧩 About the Project
 
@@ -120,9 +115,9 @@ You can easily:
 
 If you’d like to connect or contribute:
 
-* **Email:** [your.email@example.com](mailto:devikadevid132@gmail.com)
-* **GitHub:** [github.com/yourusername](https://github.com/Devikadevi-D)
-* **LinkedIn:** [linkedin.com/in/yourprofile](http://linkedin.com/in/devika-devi)
+* **Email:** [Email](mailto:devikadevid132@gmail.com)
+* **GitHub:** [Github](https://github.com/Devikadevi-D)
+* **LinkedIn:** [Linkedin](http://linkedin.com/in/devika-devi)
 
 ---
 
